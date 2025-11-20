@@ -19,7 +19,7 @@ async function main() {
   if (!CONTRACT) throw new Error("CONTRACT_ADDR not set in .env");
 
   // 🔧 ファイルパスを指定
-  const csvPath = "dataset/100645.csv";
+  const csvPath = "dataset/Review_best.csv";
   // 🔧 ファイル名だけ取り出す（拡張子なし）
   const fileBaseName = path.basename(csvPath, ".csv");
 
